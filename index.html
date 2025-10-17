@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aditya's Portfolio</title>
+  <link rel="stylesheet" href="src/output.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&family=Orbitron:wght@400..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tiny5&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body class="font-serif box-border m-0 p-0">
+
+  <!-- Hero Section -->
+  <header class="relative min-h-screen overflow-hidden" id="hero">
+    <video 
+     src="video/galaxy.mp4"
+     autoplay
+     loop
+     muted
+     class="w-full object-cover h-full absolute top-0 left-0 z-0">
+    </video>
+
+    <!-- GlassMorhic Nav -->
+    <nav class="flex justify-between items-center fixed  bg-white/10 px-7 py-2 w-full border-b border-white/30 backdrop-blur-md backdrop-saturate-150 shadow-[0_8px_32px_0_rgba(31,38,135,0.37)] z-[999] ">
+
+      <!-- Logo -->
+      <section class="relative left-5 top-2">
+        <img src="logo1.png" class="w-[90px] h-[60px] object-cover">
+      </section>
+      
+      <!-- Nav-Bar -->
+      <ul class="hidden sm:flex gap-8">
+         <li>
+           <a href="#about" class="link">About Me</a>
+         </li>
+         <li>
+           <a href="#skills" class="link">Skills</a>
+         </li>
+         <li>
+           <a href="#project" class="link">Project</a>
+         </li>
+         <li>
+           <a href="#contact" class="link">Contact</a>
+         </li>
+      </ul>
+
+      <!-- Open Button -->
+      <button id="openMenu" class="text-white text-2xl sm:hidden">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </nav>
+    <!-- Sidebar -->
+    <div id="sidebar" class="fixed top-0 right-0 h-full w-0 bg-white/10 z-[999] backdrop-blur-[10px] overflow-hidden transition-all duration-500 opacity-0">
+      <!-- Close Button -->
+      <button id="closeMenu" class="absolute top-5 right-5 text-white text-2xl">
+        <i class="fa-solid fa-x"></i>
+      </button>
+
+      <ul class="flex flex-col items-center gap-8 mt-24 text-white">
+         <li>
+           <a href="#about" class="link">About Me</a>
+         </li>
+         <li>
+           <a href="#skills" class="link">Skills</a>
+         </li>
+         <li>
+           <a href="#project" class="link">Project</a>
+         </li>
+         <li>
+           <a href="#contact" class="link">Contact</a>
+         </li>
+      </ul>
+    </div>
+
+    <!-- Name Section -->
+     <section class="absolute top-1/2 left-1/2 -translate-x-1/2 sm:-translate-y-1/2 -translate-y-1/3 flex flex-col md:flex-row items-center justify-between gap-12 w-[90%] md:w-[80%] text-white">
+      
+      <!-- Left: Intro Text -->
+      <div class="flex flex-col gap-6 font-bold text-center md:text-left md:w-1/2">
+        <h3 class="text-3xl md:text-4xl lg:text-5xl">Hi 👋</h3>
+        <h2 class="text-4xl md:text-6xl lg:text-7xl bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-400 bg-clip-text text-transparent">
+          I'm Aditya
+        </h2>
+        <h4 class="text-2xl md:text-3xl lg:text-4xl text-white/90">Frontend Developer</h4>
+    
+        <p class="text-white/70 mt-4 text-base md:text-lg max-w-lg">
+          I design and develop modern, responsive websites with a focus on clean UI/UX, animations, and performance. Passionate about turning ideas into reality.
+        </p>
+    
+        <!-- Buttons -->
+        <div class="flex gap-6 mt-6 justify-center md:justify-start">
+          <a href="#project" class="btn">
+            My Work
+          </a>
+          <a href="#" class="px-8 py-3 rounded-xl border border-white/30 hover:bg-white/10 transition text-lg font-semibold">
+            Resume
+          </a>
+        </div>
+      </div>
+
+  <!-- Right: Profile Image -->
+      <div class="w-[300px] h-[300px] md:w-[350px] md:h-[350px] lg:w-[400px] lg:h-[400px] border border-white/20 rounded-full overflow-hidden items-center justify-center shadow-[0_0_35px_rgba(128,0,255,0.4)] hover:scale-105 transition-transform duration-500 hidden sm:flex">
+        <img src="images/profile.jpg" alt="Profile Image" class="pl-3 w-full h-full object-contain">
+      </div>
+    </section>
+
+  </header>
+
+  <!-- About Me Section -->
+  <div class="relative min-h-screen overflow-hidden">
+   <video
+    src="video/galaxy.mp4"
+    autoplay
+    loop
+    muted
+    class="w-full object-cover h-full absolute top-0 left-0 z-0"></video>
+
+    <section class="relative">
+
+    <h2 class="text-white pt-[8%] mb-[8%] ml-[5%] sm:mb-[10%] text-5xl font-[Tiny5] z-40" id="about">About Me</h2>
+
+    <section class="text-white relative flex flex-col lg:flex-row lg:justify-center gap-12 lg:gap-12 px-4 md:px-8 left-1/2 -translate-x-1/2 lg:w-[1200px]">
+      <div class="aboutCard">
+        <p class="text-xl lg:text-lg sm:text-[16px] leading-loose">I am a passionate Frontend Developer who loves to create stunning, beautiful and user-friendly websites. I enjoy bringing ideas into life.</p>
+      </div>
+ 
+      <div class="aboutCard">
+       <div class="icon_btn">
+         <h4 class="text-2xl sm:text-[16px]">Progress</h4>
+         <div class="border border-gray-700/30 shadow-[inset_0px_0px_10px_2px_rgba(0,0,0,0.45)] p-2 rounded-md">
+           <i class="fa-solid fa-arrows-rotate text-2xl  sm:text-[16px] animate-[spin_1s_linear_infinite]"></i>
+         </div>
+       </div>
+        <p class="mt-2 leading-loose text-xl lg:text-lg  sm:text-[16px]">I have finished learning about JavaScript and made some projects. Currently learning Java.</p>
+      </div>
+ 
+      <div class="aboutCard">
+       <div class="icon_btn w-[150px]">
+         <h4 class="text-2xl sm:text-[16px]">Goal</h4>
+         <div class="border border-gray-700/30 shadow-[inset_0px_0px_10px_2px_rgba(0,0,0,0.45)] p-2 rounded-md">
+           <svg xmlns="http://www.w3.org/2000/svg" width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-goal-icon lucide-goal"><path d="M12 13V2l8 4-8 4"/><path d="M20.561 10.222a9 9 0 1 1-12.55-5.29"/><path d="M8.002 9.997a5 5 0 1 0 8.9 2.02"/></svg>
+         </div>
+       </div>
+        <p class="mt-2 leading-loose text-lg lg:text-md  sm:text-[16px]">To learn React & Nextjs before December ends and then build some beautiful and stunning websites using three.js and framer motion. </p>
+      </div>
+    </section>
+
+     
+    </section>
+   </div>
+
+   <!-- Skills Section -->
+   <div class="relative min-h-screen overflow-hidden">
+    <video
+    src="video/galaxy.mp4"
+    autoplay
+    loop
+    muted
+    class="w-full h-full object-cover absolute top-0 left-0 z-0"></video>
+
+    <section class="relative">
+
+      <h2 class="lg:block text-white pt-[7%] mb-[6%] sm:mb-[10%] ml-[5%] text-5xl font-[Tiny5] z-40" id="skills">Tech Stack</h2>
+
+      <section class="relative grid place-items-center">
+        <div class="techStack grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 place-items-center mx-[10%] md:gap-10">
+          <div class="tech_btn">
+            <img src="images/java.svg" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="Java">
+          </div> 
+          <div class="tech_btn">
+            <img src="images/html.svg" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="HTML">
+          </div>
+          <div class="tech_btn">
+            <img src="images/css.svg" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="CSS">
+          </div>
+          <div class="tech_btn">
+            <img src="images/javascript.png" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="JavaScript">
+          </div>
+          <div class="tech_btn">
+            <img src="images/tailwindcss.svg" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="TailwindCss">
+          </div>
+          <div class="tech_btn">
+            <img src="images/github.png" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="GitHub">
+          </div>
+          <div class="tech_btn">
+            <img src="images/git.svg" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="GitBash">
+          </div>
+          <div class="tech_btn">
+            <img src="images/typescript.png" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="TypeScript">
+          </div>
+          <div class="tech_btn">
+            <img src="images/react.png" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="React">
+          </div>
+          <div class="tech_btn">
+            <img src="images/nextjs.svg" class="h-[30px] w-[30px] sm:h-[60px] sm:w-[60px] object-cover" alt="Nextjs">
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+   </div>
+  
+   <!-- Project Section -->
+    <div class="min-h-screen relative overflow-hidden" id="project">
+      <video src="video/galaxy.mp4"
+      autoplay
+      loop 
+      muted
+      class="w-full h-full object-cover absolute z-0"></video>
+
+      <section class="relative pb-[5%] pt-[8%]">
+        <h2 class="lg:block text-white mb-[6%] sm:mb-[12%] ml-[5%] text-5xl font-[Tiny5] z-40" id="project">Projects</h2>
+      
+        <section class="relative w-full flex flex-col place-items-center lg:justify-between flex-wrap lg:items-start px-[5%] z-40 lg:flex-row gap-16 lg:gap-10 md:gap-20 sm:gap-16 z-50">
+          <!-- Color Memory -->
+          <div class="project-card project-section">
+            <div class="rounded-t-xl overflow-hidden">
+              <img src="images/game.png" class="w-[300px] h-auto object-cover" alt="Color Memory Game">
+            </div>
+            <div class="px-4 py-4 bg-[linear-gradient(to_right,#232526,#414345)] rounded-b-xl overflow-hidden">
+              <h4 class="text-xl text-white font-[Orbitron] font-[600] text-shadow-white mb-4">Color Memory Game</h4>
+              <p class="mb-4 w-[250px] text-white font-[Playfair_Display] leading-relaxed">The Color Memory Game is a fun and interactive brain-training game designed to test<span class="detail hidden"> and improve your memory and concentration skills.The game displays a sequence of colors that the player must remember and repeat in the exact order. With each correct attempt, the sequence becomes longer and more challenging, pushing your memory to the limit!</span>
+              <span class="readMore hover:underline cursor-pointer text-blue-500 font-serif font-bold">Read more</span>
+              <span class="showLess hover:underline cursor-pointer text-blue-500 font-serif font-bold hidden">Show less</span>
+            </p>
+              <div class="flex gap-3.5">
+                <!-- Website Link-->
+                <a href="https://color-memory-game-psi.vercel.app/" target="_blank">
+                  <button class="project_btn shadow-[0px_0px_40px_9px_rgba(34,25,120,0.63)]">
+                    <span class="font-[Playfair_Display] font-bold leading-4">View</span>
+                    <i class="fa-solid fa-arrow-right ml-2"></i>
+                  </button>
+                </a>
+                <!-- GitHub Link -->
+                <a href="https://github.com/Aditya-hub807/Color_Memory_Game" target="_blank">
+                  <button class="project_btn bg-[linear-gradient(to_right,#ee0979,#ff6a00)] shadow-[0px_0px_40px_9px_rgba(34,25,120,0.63)]">
+                    <span>GitHub</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+  
+          <!-- GitHub Repo Clone -->
+          <div class="project-card project-section">
+            <div class="rounded-t-xl overflow-hidden">
+              <img src="images/repo.png" class="w-[300px] h-auto object-cover" alt="GitHub Repo Clone">
+            </div>
+            <div class="px-4 py-4 bg-[linear-gradient(to_right,#232526,#414345)] rounded-b-xl overflow-hidden">
+              <h4 class="text-xl text-white font-[Orbitron] font-[600] text-shadow-white mb-4">GitHub Repo Clone</h4>
+              <p class="mb-4 w-[250px] text-white font-[Playfair_Display] leading-relaxed">
+                A simple GitHub Repository page clone built using HTML, CSS, and JavaScript.<span class="detail hidden">
+                  This project replicates the clean and minimal design of a real GitHub repository page to practice front-end development skills like layout structuring, styling, and responsive design.
+                </span>
+                <span class="readMore hover:underline cursor-pointer text-blue-500 font-serif font-bold">
+                  Read more
+                </span>
+                <span class="showLess hover:underline cursor-pointer text-blue-500 font-serif font-bold hidden">
+                  Show less
+                </span>
+              </p>
+              <div class="flex gap-3.5">
+                <!-- WebSite Link -->
+                <a href="https://git-hub-repo-clone-eta.vercel.app/" target="_blank">
+                  <button class="project_btn shadow-[0px_0px_40px_9px_rgba(34,25,120,0.63)]">
+                    <span class="font-[Playfair_Display] font-bold leading-4">View</span>
+                    <i class="fa-solid fa-arrow-right ml-2"></i>
+                  </button>
+                </a>
+                <!-- GitHub Link -->
+                <a href="https://github.com/Aditya-hub807/GitHub_Repo_Clone" target="_blank">
+                  <button class="project_btn bg-[linear-gradient(to_right,#ee0979,#ff6a00)] shadow-[0px_0px_40px_9px_rgba(34,25,120,0.63)]">
+                    <span>GitHub</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+  
+          <!-- Random User -->
+          <div class="project-card project-section">
+            <div class="rounded-t-xl overflow-hidden">
+              <img src="images/user.png" class="w-[304px] h-auto object-cover" alt="Random User Generator">
+            </div>
+            <div class="px-4 py-4 bg-[linear-gradient(to_right,#232526,#414345)] rounded-b-xl">
+              <h4 class="text-xl text-white font-[Orbitron] font-[600] text-shadow-white mb-4">Random User Generator</h4>
+              <p class="mb-4 w-[250px] text-white font-[Playfair_Display] leading-relaxed">
+                A web app that generates random user profiles using the Random User API.<span class="detail hidden">
+                  Click a button to fetch and display details like name, email, location, and profile picture. Perfect for practicing API integration and dynamic DOM updates.
+                </span>
+                <span class="readMore hover:underline cursor-pointer text-blue-500 font-serif font-bold">
+                  Read more
+                </span>
+                <span class="showLess hover:underline cursor-pointer text-blue-500 font-serif font-bold hidden">
+                  Show less
+                </span>
+              </p>
+              <div class="flex gap-3.5">
+                <a href="https://color-memory-game-psi.vercel.app/" target="_blank">
+                  <button class="project_btn shadow-[0px_0px_40px_9px_rgba(34,25,120,0.63)]">
+                    <span class="font-[Playfair_Display] font-bold leading-4">View</span>
+                    <i class="fa-solid fa-arrow-right ml-2"></i>
+                  </button>
+                </a>
+                <a href="https://github.com/Aditya-hub807/Random_User" target="_blank">
+                  <button class="project_btn bg-[linear-gradient(to_right,#ee0979,#ff6a00)] shadow-[0px_0px_40px_9px_rgba(34,25,120,0.63)]">
+                    <span>GitHub</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                  </button>
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </section>
+      
+    </div>
+
+    <!-- Contact Section -->
+    <div class="min-h-screen relative bg-gradient-to-r from-[#000000] via-[#1b2735] to-[#090a0f]">
+      
+      <h2 class=" text-white pt-[4%] mb-[4%] ml-[5%] text-5xl font-[Tiny5] z-40" id="contact">Contact me</h2>
+
+      <section class="relative flex justify-center items-center gap-14 pb-[5%]">
+
+        <form class=" bg-gradient-to-br from-[#1b1b1b] via-[#1b1b1b] to-[#070707] px-6 py-6 border border-white/20 rounded-lg flex flex-col gap-10 shadow-[inset_0px_0px_30px_2px_rgba(0,0,0,0.45)] w-[400px]" action="https://formspree.io/f/xwprywpv" method="POST">
+        <!-- Name -->
+         <div>
+          <h5 class="font-medium font-[Roboto] text-xl mb-2 text-white">Name</h5>
+          <label for="name"></label>
+          <input type="text" id="name" name="name" placeholder="Enter your name" class="form-input" required>
+         </div>
+
+         <!-- Email -->
+          <div>
+            <h5 class="font-medium font-[Roboto] text-xl mb-2 text-white">Email</h5>
+            <label for="email"></label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" class="form-input" required>
+          </div>
+
+          <!-- Message -->
+          <div>
+            <h5 class="font-medium font-[Roboto] text-xl mb-2 text-white">Message Me</h5>
+            <label for="message"></label>
+            <textarea id="message" name="message" placeholder="Enter your message for me" rows="4" cols="30" class="form-input"></textarea>
+          </div>
+
+          <!-- Submit Button -->
+           <div>
+            <input type="submit" value="Submit" class="border-2 border-gray-400/25 px-5 py-1.5 rounded-sm text-white bg-blue-500 font-bold font-[Playfair_Display] cursor-pointer active:scale-[0.98] hover:bg-blue-700 duration-300">
+           </div>
+        </form>
+
+        <ul class="border border-white/20 px-5 py-7 flex flex-col gap-12 items-center justify-center rounded-md backdrop-blur-md bg-gradient-to-br from-blue-500/10 via-purple-500/10 to-pink-500/10 shadow-[0_0_25px_5px_rgba(0,0,0,0.3),inset_0_0_10px_2px_rgba(255,255,255,0.1)] transition-all duration-500 hover:scale-[1.02] hover:shadow-[0_0_40px_10px_rgba(99,102,241,0.4)]">
+          <!-- X -->
+           <li>
+            <a href="https://x.com/AdityaKrSi66307" class="text-2xl text-white border bg-gradient-to-br from-[#1b1b1b] to-[#070707] px-3 py-2 rounded-md duration-500 hover:animate-pulse shadow-[0px_0px_10px_5px_rgba(255,255,255,0.2)]" target="_blank">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+          </li>
+          <!-- LinkedIn -->
+          <li>
+            <a href="https://www.linkedin.com/in/aditya-kumar-singh-090312290/" class="text-2xl text-white border bg-gradient-to-br from-[#1b1b1b] to-[#070707] px-3 py-2 rounded-md duration-500 hover:animate-pulse shadow-[0px_0px_10px_5px_rgba(255,255,255,0.2)]" target="_blank">
+              <i class="fa-brands fa-square-linkedin"></i>
+            </a>
+          </li>
+          <!-- GitHub -->
+          <li>
+            <a href="https://github.com/Aditya-hub807" class="text-2xl text-white border bg-gradient-to-br from-[#1b1b1b] to-[#070707] px-3 py-2 rounded-md duration-500 hover:animate-pulse shadow-[0px_0px_10px_5px_rgba(255,255,255,0.2)]" target="_blank">
+              <i class="fa-brands fa-github"></i>
+            </a>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- footer section -->
+     <footer class="text-center text-gray-300 py-6 bg-[linear-gradient(to_right,#0a0a0a,#1a1a1a,#2a2a2a)] border-t border-white/10 shadow-[0_-2px_15px_rgba(255,255,255,0.1)]">
+      <p class="text-lg font-[Playfair_Display] tracking-wide">&copy; 2025 <span class="text-white font-semibold">Aditya Kr Singh</span>. All rights reserved.</p>
+    </footer>
+
+  <script src="port.js"></script>
+</body>
+</html>
